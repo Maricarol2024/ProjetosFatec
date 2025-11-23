@@ -1,13 +1,13 @@
-public class HistoticoConsulta {
+public class HistoricoConsulta {
 
     private int id;
     private String dataConsulta;
     private String observacoes;
     
-    public HistoticoConsulta() {
+    public HistoricoConsulta() {
     }
     
-    public HistoticoConsulta(int id, String dataConsulta, String observacoes) {
+    public HistoricoConsulta(int id, String dataConsulta, String observacoes) {
         this.id = id;
         this.dataConsulta = dataConsulta;
         this.observacoes = observacoes;
