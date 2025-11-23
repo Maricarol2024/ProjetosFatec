@@ -1,0 +1,30 @@
+public class AdvogadoAgendamento {
+
+    private int advogadoId;
+    private int agendamentoId;
+
+    public AdvogadoAgendamento() {
+    }
+
+    public AdvogadoAgendamento(int advogadoId, int agendamentoId) {
+        this.advogadoId = advogadoId;
+        this.agendamentoId = agendamentoId;
+    }
+
+    public int getAdvogadoId() {
+        return advogadoId;
+    }
+
+    public void setAdvogadoId(int advogadoId) {
+        this.advogadoId = advogadoId;
+    }
+
+    public int getAgendamentoId() {
+        return agendamentoId;
+    }
+
+    public void setAgendamentoId(int agendamentoId) {
+        this.agendamentoId = agendamentoId;
+    }
+
+}
